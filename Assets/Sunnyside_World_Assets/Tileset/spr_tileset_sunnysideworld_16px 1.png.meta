@@ -1,0 +1,6400 @@
+fileFormatVersion: 2
+guid: 33d4b04214cf8964685d21c856d3d892
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_4
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 993
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34aacfd71eea4624db7e062975c2630e
+      internalID: 175002496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_5
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 993
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ee1565c51e8ea4e8022bcf2ff765ee
+      internalID: 638290089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_6
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 993
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dcb4e70b4958d04e963f453e7f977cc
+      internalID: -1285484405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_7
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 993
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3244d7c885374634cbbe4c4864fe27ca
+      internalID: 758528549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_8
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 996
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df75ea6f46784d948a64d3d957563f22
+      internalID: -999646584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_9
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1001
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c0969f6f0b6f7c46b9e381b7603d33c
+      internalID: -1272768383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_10
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1000
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d849a43149a194d97545daad18a3a8
+      internalID: 1613264742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_11
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 997
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9222cd594f55eb47b3f4cec421ef28e
+      internalID: -691982612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_18
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 981
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f505d010642484a9d34c7769c5d7c8
+      internalID: 696327092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_21
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 995
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb1e200c536e8f4aa69db4a3304ceb1
+      internalID: 2141745823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_23
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 977
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ea9ab335366b245b7fa6da847750bf
+      internalID: -1250566948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_24
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 977
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b2334a5f48d871488a85e58eeb06819
+      internalID: 1345245644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_25
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 980
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809919dc64c2c4847b70e9727d8c0dd5
+      internalID: 589504314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_26
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 985
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1dfb3c921521bd47a3bf1b3561f24e7
+      internalID: 356648519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_27
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 984
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3535c7409a2b59d4ab104f90aeb5afb8
+      internalID: 1146005734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_28
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 981
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ffa28950069b7643a9f1ecef8ca56f9
+      internalID: -505319927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_31
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 977
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9069bfc6a7a2f54a826df9255d0e172
+      internalID: -1474412746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_32
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 977
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8626d9a5bd8b74399918f8ad7a45c8
+      internalID: -1498124189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_33
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 979
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a714974bbf7e43408d51c1524768823
+      internalID: 1907600412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_34
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 978
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf15c91ea857cb642a578fbeae10b6ed
+      internalID: 1756175005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_35
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 965
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc6ef178d7d9c9343981457198700140
+      internalID: -7838430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_36
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 965
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a8121cfbd281e4eb79ecea752d5b56
+      internalID: -770673272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_37
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 965
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d7f36de19fd144f8ffae457987a871
+      internalID: 905279714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_38
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 965
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba15aa688a3bad41831f977f174f05e
+      internalID: -1723985804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_39
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 963
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688871be418b26a46b75cf581f22e3d7
+      internalID: -1854145883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_40
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 967
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896c47fff3cc14d4ca76333f3768e39a
+      internalID: -1308187016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_41
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 967
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea00b14ea12236449afa9ba6c5feefb
+      internalID: -988954579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_42
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 964
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed720a36ec406b447b08f80c028f90a2
+      internalID: -1599712141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_43
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 963
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06b35c32717bfff4cb97c09d7ef538bd
+      internalID: -985996756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_45
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 961
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c863d156e72d3540a0fd685b10b0b99
+      internalID: 104165613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_46
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 949
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 813c83ed5f47fde469963ed5fb70b86a
+      internalID: 835606348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_47
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 961
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecdf3abf689f8c0418bbea35aa27cdb3
+      internalID: -1062873385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_49
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 928
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aff983975bb69e45a14cd17d09d98bc
+      internalID: 1401987789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_51
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 949
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61cc0aacdfb5470478c350fe2828f7e5
+      internalID: 131833090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_52
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 949
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7e00ec6d14bc242a563e3427d81f74
+      internalID: 1288515415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_53
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 949
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fd98252a7ff25b47b9405957c0a813f
+      internalID: -180628934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_54
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 949
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb2df9685140114e941a97d65872572
+      internalID: -518619627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_55
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 948
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c1c84f3b0e7e94f83d30463d96d4f5
+      internalID: 1665221160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_56
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 948
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c89ffe6a426c1049aeb3b33a3e4eccb
+      internalID: 450876025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_57
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 947
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 059eec05e1e4022429374ee5d8d349c6
+      internalID: -1888949415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_58
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 952
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b7093cd2a097549a69f412a6a7b2aa
+      internalID: 1771319336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_59
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 949
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b478b1df736b584cad832325fa0f9c3
+      internalID: -559349219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_61
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 944
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41c7a38198ddd542aa420d80a94cf54
+      internalID: 2123442287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_62
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 928
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853342a65a686da4290d20790fa5eaf8
+      internalID: 95701855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_63
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 928
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3b35d1761f2d24fac1ee61477c0140
+      internalID: 1146924434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_64
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 928
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a42ca87974ed9bc4a9e0c6fa9417b9a1
+      internalID: 88432854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_65
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 929
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1c3f149cb3e8b42a385ee03e6a1ed0
+      internalID: 1073784530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_68
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 937
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7180af0a16d4311409bf067943bda2e3
+      internalID: -1070134626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_69
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 917
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553622bd8f8f63c4caf55eb1154355e2
+      internalID: -2038103500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_70
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 894
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356727f5c2c04df4b93b9ff28ec854cb
+      internalID: 915122204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_73
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 895
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e35107d991ce144b9a7c044d46127a
+      internalID: 476362700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_75
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 896
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d25d716fc52a64cafef9ccbb088c89
+      internalID: -177875791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_76
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 896
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49da75a35f8e825419b6ddf4c1b515f9
+      internalID: -1333546080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_77
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 889
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 692d192015763664e88531c17cbbcb92
+      internalID: 2043119470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_78
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 882
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6cdb499574a7c4da5c2c0de0041f6d
+      internalID: -2135250595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_79
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 882
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f32fa2b28c72548b5311116dd6a406
+      internalID: -940486489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_82
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 844
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ad966f0e57ede478357ab285502b6d
+      internalID: 3885842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_83
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 849
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310f48820f7297041a45417438dd6a22
+      internalID: -2040929487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_84
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 851
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172f5f75389b4374b9f9bd09d6147528
+      internalID: 872858356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_85
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 851
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd0ea1561bd5b9b4a8e92c77bcde11ce
+      internalID: -733465572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_86
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 850
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9d306d0ca5aae46a937a0b178a7e83
+      internalID: -1727680604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_87
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 850
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f60e4e5900e274d8823c1e86d8bfcc
+      internalID: -1623344576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_88
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 850
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a23c19b8bad63844918a116bdfddd3e
+      internalID: 1613661024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_89
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 849
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0bf58420e304a14891b4439a008a541
+      internalID: 1238254531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_90
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 848
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee191e28713618e4f95403ae0dc37dad
+      internalID: -281288134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_91
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 848
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10f9afa781789b43abf06c2df995106
+      internalID: 394777271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_92
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 849
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f755129e7188a6468923661ed517275
+      internalID: -1467878605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_93
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 851
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8391ab38843898b41912da834b9eaa2e
+      internalID: 651329785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_94
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 850
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be3147f901196fd44b76b8bfcb075ebe
+      internalID: -1349864537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_95
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 848
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045a45f5c4ba33341b564cf4a1cdf85a
+      internalID: 1059588563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_96
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 849
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f019c39fe7eff439ab01af6450d972
+      internalID: 451013546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_97
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 850
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c01abe76633354c85a5edd07ee8df8
+      internalID: 498342073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_98
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 852
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 406e1c2d385852a40917fb898c7983ad
+      internalID: 973206999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_99
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 852
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f2b2389536573489c28c6bafba451e
+      internalID: -1070187765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_102
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 835
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc4bac46b10a1d4dbbb5034f7812a1f
+      internalID: 893744879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_103
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 835
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0215444ea52ed6847bdf596b6e8c919c
+      internalID: 1185130791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_104
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 834
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d56e9d82208fb5a4193f5fbd36fc8e75
+      internalID: 1595509877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_105
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 836
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b2e68d1d49a4145a162c84b0ff1c8f
+      internalID: 1479051438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_106
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 837
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5510b3b6af24bc042a95079a5a61de88
+      internalID: 1889686412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_107
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 836
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd875bdf4d922914ba11e1d9337f02ab
+      internalID: 1014597412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_108
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 836
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b3d9f8841fc884393622ac5163e3b5
+      internalID: 190157502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_109
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 837
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4e46e89049454347ad8589a53cb6c2b
+      internalID: -1568562772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_110
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 836
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802fae96bdc8e344fb67c2cbc037fcdc
+      internalID: -1225218044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_111
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 837
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adff6ba848a81b54c9f2d1d87671b120
+      internalID: -1392549763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_112
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 837
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d064751cd6c3114281f39d7cbd35a42
+      internalID: 137256910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_113
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 837
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cdce315f84076c4d9fcefd82e9c8ca8
+      internalID: 740382119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_114
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 837
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba71af5a6156414cabc7ec172a4d5a2
+      internalID: 1605017002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_115
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 837
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81b8b8b431d1444898151f340358efb
+      internalID: 1990115156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_118
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 820
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400b729993e38034a9a45b17041eb87b
+      internalID: 118223575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_119
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 818
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd248c6c0e7f77a428249e4e8d2e65da
+      internalID: -664907291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_120
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 818
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f565a7714d8fb1459607e371180712c
+      internalID: 1289723765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_121
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 823
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 707403b775df85d40a5d89cb2e1cd4f8
+      internalID: 2080740974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_122
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 823
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dec84a1dfa8df54cbddef9eb2527935
+      internalID: -983574508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_123
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 823
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be92a0736111b934bb3a075fb634ab59
+      internalID: 546403821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_124
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 823
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7356ce2d58503c2449436edd6ec02856
+      internalID: 2074809500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_125
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 823
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67720b5589750bd46bf1e36e1819e45c
+      internalID: 2022945593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_126
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 823
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae9ee42ebf0c4b48ba501de25e1e2f2
+      internalID: 358346996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_127
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 823
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03a3e725eebe6a478fb52e85699697e
+      internalID: 805615152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_128
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 823
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b3d2e677395a8344b8b1f4fd3d5db4d
+      internalID: 857572186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_129
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 823
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d40733ebb629e48bdde98a9630e2cb
+      internalID: 2132074622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_130
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 823
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c438ca95f1c90624091f635a733ba805
+      internalID: 290971964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_131
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 823
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63b241236c28194f9ae83ea6ffd2a42
+      internalID: -1048480228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_134
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 802
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1159fe9a1a0a3644ab4271694df8a479
+      internalID: -312278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_135
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 802
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02b6be6f6032f9449bbbd28806af00eb
+      internalID: 4210187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_136
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 807
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6017b92d9035960459d757a80e81a5bc
+      internalID: -101028138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_137
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 806
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95b08d16e92d230478ef2fafcf48f106
+      internalID: -1553654012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_138
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 806
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30827f20144eb1c40985bd0326890c29
+      internalID: -811803580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_139
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 807
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f5404c90ee18174c8937220796acf80
+      internalID: -12816621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_140
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 807
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b4eb74f16e7584c8abfc82cb2e8577
+      internalID: 53742910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_141
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 807
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc523d2ad522cd4b96cd51f5e3feb39
+      internalID: -963929134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_142
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 807
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468cad4b014131744bada1fb76335961
+      internalID: -1819097369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_143
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 807
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215527080ecd54e4b884bc8b5e943f6b
+      internalID: 1611206928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_144
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 807
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a06e9fad635a84b47a6f78660f0e7f47
+      internalID: 1383354583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_145
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 805
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b6b3d941b2eee44b6e4bae3e744a90
+      internalID: -870388516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_146
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 807
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715e2fc74e397a740a785671bdfe5d66
+      internalID: -823140452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_147
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 784
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7827ddf95bf6c554fac3428fbded05d8
+      internalID: -483152578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_148
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 775
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7220d0677643c84bb45282edb2045e1
+      internalID: -1397012994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_149
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 774
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87e1da137762ebf4981df2984f948a0f
+      internalID: -2087624874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_150
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 774
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90af2f1842ac9b9409e62bcfba9cb5f2
+      internalID: 336048130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_151
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 775
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b442649ce4234042be4bd2845cb716d
+      internalID: 1419388129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_152
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 774
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b977ece8fcd80784c86b1dd61b3dfc8d
+      internalID: -1264445539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_153
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 775
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2674c1ddd19bcd54cbe7aaa9373f3b57
+      internalID: 14684968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_154
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 773
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3366d2dc648a3184d8cf43f8dc11da4d
+      internalID: 1328722717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_155
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 752
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3437135a670be8418d32cbeffbc76b9
+      internalID: 1167750854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_156
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 771
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d011a959b1431a45b412454b7af5787
+      internalID: 1538632552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_157
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 771
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46cb7e2225a58ed4fa915e16765c2200
+      internalID: -957081014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_158
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 771
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f809cab81fbc2459e8a0687b13b907
+      internalID: -898893083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_159
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 771
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef88a15f117ee184c8839c330628c45e
+      internalID: -33181637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_160
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 771
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45dc39298e06fc54bbd1c106952db27c
+      internalID: 685108354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_161
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 768
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1449a248688a424696843156c2c41b5
+      internalID: 815646857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_162
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 772
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8063feb421114b8419f19b9bebc96c4c
+      internalID: 30769017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_163
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 775
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b34593f6a1a6594ebcf481b8db874f7
+      internalID: -545065921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_164
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 774
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5bde424685f6984b93b2ce7a43565e4
+      internalID: 2064250380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_165
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 774
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a509f1eb8fb3b2d48be6b3a98afe5325
+      internalID: 646077370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_166
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 754
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b450568409c9b604a8e1c32564092b44
+      internalID: 718645827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_167
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 753
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41a501be65c3f9149aba84265bb4a89d
+      internalID: -190006894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_168
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 720
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f288f8b5f8ba89c44a17883a17241655
+      internalID: -318923895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_169
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 752
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72092714fc351fc41be511bcccdf7528
+      internalID: -1524042019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_170
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 738
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e411e550b42d22b418348def6c0843d8
+      internalID: 783962750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_171
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 739
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b11a6b071113fb4b80cf1b6e4710046
+      internalID: 892630690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_172
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 738
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9536d575a6818a40a80f15f768c36f4
+      internalID: -2117403525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_173
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 740
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c1a4d0b80cd774a80a3ae44df890bf
+      internalID: -1665652882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_174
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 741
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd3980b441c267419bf37064e4b8f30
+      internalID: 1523151039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_175
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 743
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfabdf8b2a5732a4098cedb8326e1c4f
+      internalID: 276326720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_176
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 742
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b99b801f928804aafb0eb1dfb96e75
+      internalID: 1376128248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_177
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 742
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d858f9f908cba644dbf154311ed5cefd
+      internalID: 1214497513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_178
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 742
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2229db35fbafda548bdcfa0a2d5a2b9c
+      internalID: 555236471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_179
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 742
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6be5f95e18cb914bb316d160dee7fab
+      internalID: 542571934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_180
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 742
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00df7ce43c44904ca87d10cfe216588
+      internalID: 1469615422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_181
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 742
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05a279052640a5c41a776e09d786e950
+      internalID: -1974075758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_182
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 742
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cf7d0334b115f4c89e68b93aa3b37d
+      internalID: 226391593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_186
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 723
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9ef845b74a863b41b19319f48a5da4f
+      internalID: -208963966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_187
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 738
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb6a748a66c419c4691e674d56d8e2de
+      internalID: -1547509890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_188
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 742
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73c1c3aa17f79544c812e7c5bd0112e1
+      internalID: -1307436611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_189
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 741
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b43288ff4ab94498dda89f3bb8df09
+      internalID: -1313773350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_190
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 741
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb07668c165c754ca778b07b6e0d0df
+      internalID: 239574399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_198
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 677
+        width: 32
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d24669b66dac844d939ddf9f48869a2
+      internalID: -135215154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_199
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 688
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd8b6bc5993dc394fa690bc0111512c9
+      internalID: 1092515580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_200
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 677
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d831b75a0d76a1247b3a26f9a8436c48
+      internalID: 557652320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_201
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 705
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f44964f231bb5540bfc46e2f8167f24
+      internalID: 1128257381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_202
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 706
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faa17c03dfdec8341a7d6f187fda340c
+      internalID: 391888140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_203
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 694
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb080e7975e3524f8535a556ea9bbf3
+      internalID: -2028683751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_204
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 707
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84628da2ab5dd6643a60d2c5158817e8
+      internalID: -1436698012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_205
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 706
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa098aeb4f6b1b4eba4028e600adeae
+      internalID: -1735417311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_206
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 706
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f9d2f7052ce214ebbb98a38b77b804
+      internalID: -1120489406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_207
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 706
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06ee51bec9de6db47be5573f24cccbfe
+      internalID: 425069181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_208
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 705
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66960df4c45d2b5429ff31b5da0222fa
+      internalID: -187534363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_209
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 689
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89ddd5ef5a3ec0f429df2e8095bb2b1a
+      internalID: 1506520246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_210
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 689
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae34898accb672f4a96cfdc8c08a0e3c
+      internalID: 771163984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_215
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 661
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440ee78550efd574b9d5a55010126a13
+      internalID: 2135219567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_216
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 659
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d688db5d11775e6448b0b97ba91dc8f0
+      internalID: 1504102934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_217
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 659
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedc1764af324314980b1f02d6f25fc7
+      internalID: -1405122005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_218
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 659
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16ad786da7344445bb2ff745f04c922
+      internalID: -2128086361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_222
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 659
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fa6e27777ccb7e44b449bc696a2b1f1
+      internalID: 1682386779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_231
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 627
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a34e3ea6f9a964e9966b4cd25a3753
+      internalID: -1750617392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_232
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 627
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31838783339fd54cac43f494ce3f998
+      internalID: 469660274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_233
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 627
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b24a79b3950c74a831fb45dabe7bad
+      internalID: 1101635956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_234
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 627
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966461cae0685434ab518809df7375e2
+      internalID: -1832461668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_239
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 595
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1913712f1154cae45915bfd33563900a
+      internalID: -1657262362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_240
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 595
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d62e50c598a80439619b0cdf2458e2
+      internalID: 21173720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_241
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 595
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f6bcdab550d2524e9b5f3f0d30a100d
+      internalID: -2000585580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_243
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 595
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74dc9795c5dad22409436ddbc0008b24
+      internalID: 350477187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_247
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 563
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44d42e9e01faca54dbfea48b1056d65d
+      internalID: -2080178156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_248
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 563
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3fb5ab3db327c04d8dfee8b7b7214ff
+      internalID: 71440669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_249
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 563
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f787fd03dce948f4fab159803bd009dc
+      internalID: -1763668794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_250
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 563
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 379f23e04c3a3324793c6183838b5bb1
+      internalID: -1409912616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_251
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 523
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f0521977e616c48a6cfdeb4e8d2e50
+      internalID: -1572709823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_252
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 536
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d0306a2bff814469b68e9dd7e2b77f
+      internalID: 1257986900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_253
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 533
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dfa4054e5f4cae47a015c82bb8884f6
+      internalID: 701405130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_254
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 531
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a55f046c4cc6441b4cba615dadaf56
+      internalID: 1020990267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_255
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 531
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd32d1664292f8e4da53f727aa33c0fd
+      internalID: -1550509184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_256
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 531
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176159e92f8a35b4daa1cd816f37731a
+      internalID: 2065290784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_257
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 531
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 877a5bc1d8b785043a92c1e7152b88ee
+      internalID: -2032383397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_258
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 496
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76c5c4118e8e004daba60ac54496469
+      internalID: -1611750380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_259
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 496
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905c5b5a7f6573948851a4baf4281c17
+      internalID: -251430363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_260
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 496
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf70f2edbc7a9848a5cad3478660ce4
+      internalID: 24944708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_261
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 496
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf6df5a3df50a0478a1dc2cae5a0f1b
+      internalID: 1527554462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_262
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 496
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1755aa70ecbdb429d0a8d9a6af502b
+      internalID: 1759733688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_263
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 497
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eda0b8b7a18cfd4e9559f6182afdfe6
+      internalID: -683143794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_264
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 496
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec9b3d4982904d42bbc46d1281e8043
+      internalID: -942532751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_265
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 496
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc36e1a5e519209469fe97c700971ead
+      internalID: 1028849231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_266
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 499
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cd102990c77ed9498f57de7c7e62cce
+      internalID: -831946827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_272
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 464
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ca9fda5a0384d469abf39cf1558328
+      internalID: 1442651850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_273
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 472
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ebd5d6b5b8d9a43a64da83e94439c3
+      internalID: -831932870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_274
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 472
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5f053ed7acdc154f8a79d81143fb408
+      internalID: -1780228812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_275
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 472
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f069be54fee4b8f4dadb8377556c0ccc
+      internalID: -138627064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_276
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 472
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef611ad036bfb984fb9605592a23f50e
+      internalID: 587870788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_277
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 480
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 662a36b6909d39c4caa701f9143095de
+      internalID: 1129703210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_278
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 480
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eabe50defa04df04f8101fc06d41029a
+      internalID: 1609849844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_279
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 482
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebacd20b40b65e14187d918eb8a03f1a
+      internalID: -1414817676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_280
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 482
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292ab00cbb45659468a0ddc401677ab9
+      internalID: -403773361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_282
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 464
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a82c6d9901f7c934a823e2e97fccad49
+      internalID: -1874584553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_283
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 465
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 879390c74cfe7b74085066d33b8090ee
+      internalID: -1164279281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_284
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 466
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e664f17531b22c84caca1196ff0da693
+      internalID: -1319824266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_285
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 466
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 576209170ef48d7489186cf9c72b1131
+      internalID: -1786374531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_296
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 306
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e69c92224829064fa965b116ff86caa
+      internalID: 2147222975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_298
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 306
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c08c4280305a044da4c2b17a37f956f
+      internalID: -431206593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_299
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 295
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb9aaac29448754ebaf54c5c138a922
+      internalID: 1817660570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_300
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 306
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfa70d9c0b7ee9e41b8228c6123de99a
+      internalID: 592827512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_301
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 305
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff568f62064048141aeb26e9ed080655
+      internalID: -210556416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_302
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 308
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43578f88d56fa984b82746a3f7758e79
+      internalID: -689825879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_303
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 308
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3880aacb889e234e9f22d2996d96a1c
+      internalID: -1854042136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_304
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 308
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3562ef9e593e7a143a25530fe24c3eab
+      internalID: 1488268779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_305
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 294
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cdd623a2703639478a528465f1d292e
+      internalID: 1206102330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_306
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 290
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8eb0ac155ccbd44a2bb4e4641e8306
+      internalID: -450607123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_307
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 290
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236a1c390ee6ab64294289be7047ceb7
+      internalID: 468706615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_308
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 289
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1898e34c76da4754c8ac2b5c22cf0b63
+      internalID: -914265292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_309
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 292
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6aa77413ea4fd040bc95d8446124e35
+      internalID: -1940828338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_310
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 291
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9f67f0615df9c47a5f7bc7c6714e9d
+      internalID: -408933537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_311
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 291
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa59a5fe16494cb438fc683e0a618cc8
+      internalID: -667966491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_312
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 274
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c116b26e22aa0e44ebcd72f61f7f0ad6
+      internalID: 1046495833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_313
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 274
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcb8b62a099f17498ae39b116cd0fa4
+      internalID: -1816628101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_314
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 272
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02dc769f616b9a94987a3d47fcfc111e
+      internalID: 1590269700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_315
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 272
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c0844e2c2b61347aeb12f93b73eadd
+      internalID: -301939713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_316
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 273
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e59c7dc7abc846c43824801f7126f36e
+      internalID: 925033236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_317
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 276
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43c1c39e66be6b14caec14f84a6588ce
+      internalID: -157455014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_318
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 276
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce5783fc80bfac4386b6ac6dedb2ccd
+      internalID: 280442361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_319
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 275
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eff2bbcd30a67444b792e0b334a7223
+      internalID: -348172085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_320
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 258
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965610bbe916b074bb7e23eb58dc9ad9
+      internalID: -304028959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_321
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 258
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65260d4caf537754dac3fd1b2b965b4e
+      internalID: -1057478761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_322
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 258
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf68ee708fd0b246ab91628c0280284
+      internalID: -956041740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_323
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 258
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3064b544bb1537408837d3055cbc98e
+      internalID: 960448726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_324
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 258
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d6a46fe55c68b644b40743ecdc9a8a7
+      internalID: -201847901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_325
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 257
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2dd95229127334eaab744461a217e5
+      internalID: 295621372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_326
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 260
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bca8c26579ff2745819e862308138e8
+      internalID: -274185761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_327
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 260
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13cd5ce031bf4e04786a6edd1855e522
+      internalID: -92022180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_328
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 259
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb51be49af33ae48926aca2c88999a9
+      internalID: -1747403467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_329
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 244
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2988a7125e7d09d45afb53d36598c22e
+      internalID: -1147209096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_330
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 241
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110bbc2fa6eb6914bbde88c9f2fe5b40
+      internalID: 1625954079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_331
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 242
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f05c29001c44944ba8d9f075f23314
+      internalID: 364973810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_332
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 243
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 441b19b1f73348a4b8a2c46283d6304f
+      internalID: -1931339380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_333
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 241
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f013079e9b35f94ba1471120ea7c069
+      internalID: -486253540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_334
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 241
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268b0b095d7f57f499673f8f2e09f002
+      internalID: -537154608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_335
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 243
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43a08ee6f6d25b64c80031f964298192
+      internalID: -368762207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_336
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 243
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfeef40ca930bbf49aa2dfdd896445e2
+      internalID: -1621971408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_337
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 224
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee2937f362108945a3d5ee12542bffb
+      internalID: 1197619180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_338
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 225
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5795f474b11c5b48851dd69771a8e13
+      internalID: -142810912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_339
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 227
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f7ead4fdaae57747a00c8739d8ff572
+      internalID: -480254839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_340
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 225
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f856eb3136b5a1a47b82e11bf2cbd037
+      internalID: -707749116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_341
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 225
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a183132cd8380304587420b614231ac0
+      internalID: -1794239969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_342
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 226
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44c16f7315b15c94985cbb90cc1ad812
+      internalID: -1389860860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_0
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 770
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db7598a59e40944092ae7d9d5141d57
+      internalID: -1644772701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_1
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 752
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dffbfb9ede26bc40842920e3b0afac4
+      internalID: 2102867796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_2
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 736
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477c41d6a8636924098350d601a795e4
+      internalID: -555564706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_3
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 720
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f31ac424163cf4b9f2a4c0f040ac62
+      internalID: -1105166045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_12
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 752
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aa98772a23a0f24dad4973f2bcba0b6
+      internalID: 518592066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_13
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 752
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c1a772e2d61514c986bf3dcabaed53
+      internalID: -1214112757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_14
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 464
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce6ee8c4485697b4e85972380c31f3ab
+      internalID: 969706078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_15
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 472
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c162d047223e4f84482ef4e32a8ef1f8
+      internalID: -2004209560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_16
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 472
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571f6e6104a9a3c4ab506ee76ce4fae2
+      internalID: -1893350691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_17
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 472
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1127e085d067cf41be867545f249828
+      internalID: 1986491618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_19
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 472
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c0fae76c11baaa4981f1d86c76d3f73
+      internalID: 1375098000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 472
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1201153560fd40d4b993b18cd0e80540
+      internalID: 934000041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_22
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 677
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9fe807dc8400e4479a21c78b0a90da8
+      internalID: 644409899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_29
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 523
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43b27586f3ede6f4a984d51df2851a22
+      internalID: -256746834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_30
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 523
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550434ca61090e24db33af7c2f131f87
+      internalID: 1982137116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_44
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 523
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cecc2c03c33b76468de8e06c9e82f0c
+      internalID: -1625184390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_48
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 705
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 861c509f223c8844c9a84301a35e0df4
+      internalID: -1003675172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_50
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 848
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c99e3eb2c18422a4392c40d35d34e8bf
+      internalID: -433813742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_60
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 848
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 461fca376dd428f4da9457650809c281
+      internalID: 1671662603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_66
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 843
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c0ac23b0827144489ff9873bda004a
+      internalID: -1845190693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_67
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 848
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21af786470c00eb48ac92eb71ffc48a6
+      internalID: 1789205724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_tileset_sunnysideworld_16px 1_71
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 843
+        width: 16
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723a0979d2d8848449a585bbbafe84e4
+      internalID: 949471721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      spr_tileset_sunnysideworld_16px 1_0: -1644772701
+      spr_tileset_sunnysideworld_16px 1_1: 2102867796
+      spr_tileset_sunnysideworld_16px 1_10: 1613264742
+      spr_tileset_sunnysideworld_16px 1_100: -854330770
+      spr_tileset_sunnysideworld_16px 1_101: -139158514
+      spr_tileset_sunnysideworld_16px 1_102: 893744879
+      spr_tileset_sunnysideworld_16px 1_103: 1185130791
+      spr_tileset_sunnysideworld_16px 1_104: 1595509877
+      spr_tileset_sunnysideworld_16px 1_105: 1479051438
+      spr_tileset_sunnysideworld_16px 1_106: 1889686412
+      spr_tileset_sunnysideworld_16px 1_107: 1014597412
+      spr_tileset_sunnysideworld_16px 1_108: 190157502
+      spr_tileset_sunnysideworld_16px 1_109: -1568562772
+      spr_tileset_sunnysideworld_16px 1_11: -691982612
+      spr_tileset_sunnysideworld_16px 1_110: -1225218044
+      spr_tileset_sunnysideworld_16px 1_111: -1392549763
+      spr_tileset_sunnysideworld_16px 1_112: 137256910
+      spr_tileset_sunnysideworld_16px 1_113: 740382119
+      spr_tileset_sunnysideworld_16px 1_114: 1605017002
+      spr_tileset_sunnysideworld_16px 1_115: 1990115156
+      spr_tileset_sunnysideworld_16px 1_116: 1868459017
+      spr_tileset_sunnysideworld_16px 1_117: -316449652
+      spr_tileset_sunnysideworld_16px 1_118: 118223575
+      spr_tileset_sunnysideworld_16px 1_119: -664907291
+      spr_tileset_sunnysideworld_16px 1_12: 518592066
+      spr_tileset_sunnysideworld_16px 1_120: 1289723765
+      spr_tileset_sunnysideworld_16px 1_121: 2080740974
+      spr_tileset_sunnysideworld_16px 1_122: -983574508
+      spr_tileset_sunnysideworld_16px 1_123: 546403821
+      spr_tileset_sunnysideworld_16px 1_124: 2074809500
+      spr_tileset_sunnysideworld_16px 1_125: 2022945593
+      spr_tileset_sunnysideworld_16px 1_126: 358346996
+      spr_tileset_sunnysideworld_16px 1_127: 805615152
+      spr_tileset_sunnysideworld_16px 1_128: 857572186
+      spr_tileset_sunnysideworld_16px 1_129: 2132074622
+      spr_tileset_sunnysideworld_16px 1_13: -1214112757
+      spr_tileset_sunnysideworld_16px 1_130: 290971964
+      spr_tileset_sunnysideworld_16px 1_131: -1048480228
+      spr_tileset_sunnysideworld_16px 1_132: -1663199259
+      spr_tileset_sunnysideworld_16px 1_133: -1676428847
+      spr_tileset_sunnysideworld_16px 1_134: -312278
+      spr_tileset_sunnysideworld_16px 1_135: 4210187
+      spr_tileset_sunnysideworld_16px 1_136: -101028138
+      spr_tileset_sunnysideworld_16px 1_137: -1553654012
+      spr_tileset_sunnysideworld_16px 1_138: -811803580
+      spr_tileset_sunnysideworld_16px 1_139: -12816621
+      spr_tileset_sunnysideworld_16px 1_14: 969706078
+      spr_tileset_sunnysideworld_16px 1_140: 53742910
+      spr_tileset_sunnysideworld_16px 1_141: -963929134
+      spr_tileset_sunnysideworld_16px 1_142: -1819097369
+      spr_tileset_sunnysideworld_16px 1_143: 1611206928
+      spr_tileset_sunnysideworld_16px 1_144: 1383354583
+      spr_tileset_sunnysideworld_16px 1_145: -870388516
+      spr_tileset_sunnysideworld_16px 1_146: -823140452
+      spr_tileset_sunnysideworld_16px 1_147: -483152578
+      spr_tileset_sunnysideworld_16px 1_148: -1397012994
+      spr_tileset_sunnysideworld_16px 1_149: -2087624874
+      spr_tileset_sunnysideworld_16px 1_15: -2004209560
+      spr_tileset_sunnysideworld_16px 1_150: 336048130
+      spr_tileset_sunnysideworld_16px 1_151: 1419388129
+      spr_tileset_sunnysideworld_16px 1_152: -1264445539
+      spr_tileset_sunnysideworld_16px 1_153: 14684968
+      spr_tileset_sunnysideworld_16px 1_154: 1328722717
+      spr_tileset_sunnysideworld_16px 1_155: 1167750854
+      spr_tileset_sunnysideworld_16px 1_156: 1538632552
+      spr_tileset_sunnysideworld_16px 1_157: -957081014
+      spr_tileset_sunnysideworld_16px 1_158: -898893083
+      spr_tileset_sunnysideworld_16px 1_159: -33181637
+      spr_tileset_sunnysideworld_16px 1_16: -1893350691
+      spr_tileset_sunnysideworld_16px 1_160: 685108354
+      spr_tileset_sunnysideworld_16px 1_161: 815646857
+      spr_tileset_sunnysideworld_16px 1_162: 30769017
+      spr_tileset_sunnysideworld_16px 1_163: -545065921
+      spr_tileset_sunnysideworld_16px 1_164: 2064250380
+      spr_tileset_sunnysideworld_16px 1_165: 646077370
+      spr_tileset_sunnysideworld_16px 1_166: 718645827
+      spr_tileset_sunnysideworld_16px 1_167: -190006894
+      spr_tileset_sunnysideworld_16px 1_168: -318923895
+      spr_tileset_sunnysideworld_16px 1_169: -1524042019
+      spr_tileset_sunnysideworld_16px 1_17: 1986491618
+      spr_tileset_sunnysideworld_16px 1_170: 783962750
+      spr_tileset_sunnysideworld_16px 1_171: 892630690
+      spr_tileset_sunnysideworld_16px 1_172: -2117403525
+      spr_tileset_sunnysideworld_16px 1_173: -1665652882
+      spr_tileset_sunnysideworld_16px 1_174: 1523151039
+      spr_tileset_sunnysideworld_16px 1_175: 276326720
+      spr_tileset_sunnysideworld_16px 1_176: 1376128248
+      spr_tileset_sunnysideworld_16px 1_177: 1214497513
+      spr_tileset_sunnysideworld_16px 1_178: 555236471
+      spr_tileset_sunnysideworld_16px 1_179: 542571934
+      spr_tileset_sunnysideworld_16px 1_18: 696327092
+      spr_tileset_sunnysideworld_16px 1_180: 1469615422
+      spr_tileset_sunnysideworld_16px 1_181: -1974075758
+      spr_tileset_sunnysideworld_16px 1_182: 226391593
+      spr_tileset_sunnysideworld_16px 1_183: -296909951
+      spr_tileset_sunnysideworld_16px 1_184: 1522311972
+      spr_tileset_sunnysideworld_16px 1_185: 244268579
+      spr_tileset_sunnysideworld_16px 1_186: -208963966
+      spr_tileset_sunnysideworld_16px 1_187: -1547509890
+      spr_tileset_sunnysideworld_16px 1_188: -1307436611
+      spr_tileset_sunnysideworld_16px 1_189: -1313773350
+      spr_tileset_sunnysideworld_16px 1_19: 1375098000
+      spr_tileset_sunnysideworld_16px 1_190: 239574399
+      spr_tileset_sunnysideworld_16px 1_191: -893475936
+      spr_tileset_sunnysideworld_16px 1_192: -564330588
+      spr_tileset_sunnysideworld_16px 1_193: 1187983886
+      spr_tileset_sunnysideworld_16px 1_194: 79908006
+      spr_tileset_sunnysideworld_16px 1_195: -2040357900
+      spr_tileset_sunnysideworld_16px 1_196: 842702700
+      spr_tileset_sunnysideworld_16px 1_197: 1870322449
+      spr_tileset_sunnysideworld_16px 1_198: -135215154
+      spr_tileset_sunnysideworld_16px 1_199: 1092515580
+      spr_tileset_sunnysideworld_16px 1_2: -555564706
+      spr_tileset_sunnysideworld_16px 1_20: 934000041
+      spr_tileset_sunnysideworld_16px 1_200: 557652320
+      spr_tileset_sunnysideworld_16px 1_201: 1128257381
+      spr_tileset_sunnysideworld_16px 1_202: 391888140
+      spr_tileset_sunnysideworld_16px 1_203: -2028683751
+      spr_tileset_sunnysideworld_16px 1_204: -1436698012
+      spr_tileset_sunnysideworld_16px 1_205: -1735417311
+      spr_tileset_sunnysideworld_16px 1_206: -1120489406
+      spr_tileset_sunnysideworld_16px 1_207: 425069181
+      spr_tileset_sunnysideworld_16px 1_208: -187534363
+      spr_tileset_sunnysideworld_16px 1_209: 1506520246
+      spr_tileset_sunnysideworld_16px 1_21: 2141745823
+      spr_tileset_sunnysideworld_16px 1_210: 771163984
+      spr_tileset_sunnysideworld_16px 1_211: -793620133
+      spr_tileset_sunnysideworld_16px 1_212: 291677840
+      spr_tileset_sunnysideworld_16px 1_213: 204073078
+      spr_tileset_sunnysideworld_16px 1_214: -687828937
+      spr_tileset_sunnysideworld_16px 1_215: 2135219567
+      spr_tileset_sunnysideworld_16px 1_216: 1504102934
+      spr_tileset_sunnysideworld_16px 1_217: -1405122005
+      spr_tileset_sunnysideworld_16px 1_218: -2128086361
+      spr_tileset_sunnysideworld_16px 1_219: -779926174
+      spr_tileset_sunnysideworld_16px 1_22: 644409899
+      spr_tileset_sunnysideworld_16px 1_220: 1713290150
+      spr_tileset_sunnysideworld_16px 1_221: -1926069382
+      spr_tileset_sunnysideworld_16px 1_222: 1682386779
+      spr_tileset_sunnysideworld_16px 1_223: -491161038
+      spr_tileset_sunnysideworld_16px 1_224: 1106984259
+      spr_tileset_sunnysideworld_16px 1_225: -1195443975
+      spr_tileset_sunnysideworld_16px 1_226: -522808125
+      spr_tileset_sunnysideworld_16px 1_227: 1573050231
+      spr_tileset_sunnysideworld_16px 1_228: 621997828
+      spr_tileset_sunnysideworld_16px 1_229: 2091781908
+      spr_tileset_sunnysideworld_16px 1_23: -1250566948
+      spr_tileset_sunnysideworld_16px 1_230: -1853051423
+      spr_tileset_sunnysideworld_16px 1_231: -1750617392
+      spr_tileset_sunnysideworld_16px 1_232: 469660274
+      spr_tileset_sunnysideworld_16px 1_233: 1101635956
+      spr_tileset_sunnysideworld_16px 1_234: -1832461668
+      spr_tileset_sunnysideworld_16px 1_235: 1230455311
+      spr_tileset_sunnysideworld_16px 1_236: 781572935
+      spr_tileset_sunnysideworld_16px 1_237: 1237505910
+      spr_tileset_sunnysideworld_16px 1_238: -1932132632
+      spr_tileset_sunnysideworld_16px 1_239: -1657262362
+      spr_tileset_sunnysideworld_16px 1_24: 1345245644
+      spr_tileset_sunnysideworld_16px 1_240: 21173720
+      spr_tileset_sunnysideworld_16px 1_241: -2000585580
+      spr_tileset_sunnysideworld_16px 1_242: 1212930061
+      spr_tileset_sunnysideworld_16px 1_243: 350477187
+      spr_tileset_sunnysideworld_16px 1_244: 2021353720
+      spr_tileset_sunnysideworld_16px 1_245: -1004518228
+      spr_tileset_sunnysideworld_16px 1_246: 968902121
+      spr_tileset_sunnysideworld_16px 1_247: -2080178156
+      spr_tileset_sunnysideworld_16px 1_248: 71440669
+      spr_tileset_sunnysideworld_16px 1_249: -1763668794
+      spr_tileset_sunnysideworld_16px 1_25: 589504314
+      spr_tileset_sunnysideworld_16px 1_250: -1409912616
+      spr_tileset_sunnysideworld_16px 1_251: -1572709823
+      spr_tileset_sunnysideworld_16px 1_252: 1257986900
+      spr_tileset_sunnysideworld_16px 1_253: 701405130
+      spr_tileset_sunnysideworld_16px 1_254: 1020990267
+      spr_tileset_sunnysideworld_16px 1_255: -1550509184
+      spr_tileset_sunnysideworld_16px 1_256: 2065290784
+      spr_tileset_sunnysideworld_16px 1_257: -2032383397
+      spr_tileset_sunnysideworld_16px 1_258: -1611750380
+      spr_tileset_sunnysideworld_16px 1_259: -251430363
+      spr_tileset_sunnysideworld_16px 1_26: 356648519
+      spr_tileset_sunnysideworld_16px 1_260: 24944708
+      spr_tileset_sunnysideworld_16px 1_261: 1527554462
+      spr_tileset_sunnysideworld_16px 1_262: 1759733688
+      spr_tileset_sunnysideworld_16px 1_263: -683143794
+      spr_tileset_sunnysideworld_16px 1_264: -942532751
+      spr_tileset_sunnysideworld_16px 1_265: 1028849231
+      spr_tileset_sunnysideworld_16px 1_266: -831946827
+      spr_tileset_sunnysideworld_16px 1_267: 314509343
+      spr_tileset_sunnysideworld_16px 1_268: 693385190
+      spr_tileset_sunnysideworld_16px 1_269: -362205613
+      spr_tileset_sunnysideworld_16px 1_27: 1146005734
+      spr_tileset_sunnysideworld_16px 1_270: -4038596
+      spr_tileset_sunnysideworld_16px 1_271: -1712347640
+      spr_tileset_sunnysideworld_16px 1_272: 1442651850
+      spr_tileset_sunnysideworld_16px 1_273: -831932870
+      spr_tileset_sunnysideworld_16px 1_274: -1780228812
+      spr_tileset_sunnysideworld_16px 1_275: -138627064
+      spr_tileset_sunnysideworld_16px 1_276: 587870788
+      spr_tileset_sunnysideworld_16px 1_277: 1129703210
+      spr_tileset_sunnysideworld_16px 1_278: 1609849844
+      spr_tileset_sunnysideworld_16px 1_279: -1414817676
+      spr_tileset_sunnysideworld_16px 1_28: -505319927
+      spr_tileset_sunnysideworld_16px 1_280: -403773361
+      spr_tileset_sunnysideworld_16px 1_281: 863471805
+      spr_tileset_sunnysideworld_16px 1_282: -1874584553
+      spr_tileset_sunnysideworld_16px 1_283: -1164279281
+      spr_tileset_sunnysideworld_16px 1_284: -1319824266
+      spr_tileset_sunnysideworld_16px 1_285: -1786374531
+      spr_tileset_sunnysideworld_16px 1_286: 1085554285
+      spr_tileset_sunnysideworld_16px 1_287: 1857937962
+      spr_tileset_sunnysideworld_16px 1_288: -137911954
+      spr_tileset_sunnysideworld_16px 1_289: 1893118425
+      spr_tileset_sunnysideworld_16px 1_29: -256746834
+      spr_tileset_sunnysideworld_16px 1_290: 1147947435
+      spr_tileset_sunnysideworld_16px 1_291: 1709044776
+      spr_tileset_sunnysideworld_16px 1_292: 154522701
+      spr_tileset_sunnysideworld_16px 1_293: -355242854
+      spr_tileset_sunnysideworld_16px 1_294: 1420924065
+      spr_tileset_sunnysideworld_16px 1_295: -1982972752
+      spr_tileset_sunnysideworld_16px 1_296: 2147222975
+      spr_tileset_sunnysideworld_16px 1_297: 1724561749
+      spr_tileset_sunnysideworld_16px 1_298: -431206593
+      spr_tileset_sunnysideworld_16px 1_299: 1817660570
+      spr_tileset_sunnysideworld_16px 1_3: -1105166045
+      spr_tileset_sunnysideworld_16px 1_30: 1982137116
+      spr_tileset_sunnysideworld_16px 1_300: 592827512
+      spr_tileset_sunnysideworld_16px 1_301: -210556416
+      spr_tileset_sunnysideworld_16px 1_302: -689825879
+      spr_tileset_sunnysideworld_16px 1_303: -1854042136
+      spr_tileset_sunnysideworld_16px 1_304: 1488268779
+      spr_tileset_sunnysideworld_16px 1_305: 1206102330
+      spr_tileset_sunnysideworld_16px 1_306: -450607123
+      spr_tileset_sunnysideworld_16px 1_307: 468706615
+      spr_tileset_sunnysideworld_16px 1_308: -914265292
+      spr_tileset_sunnysideworld_16px 1_309: -1940828338
+      spr_tileset_sunnysideworld_16px 1_31: -1474412746
+      spr_tileset_sunnysideworld_16px 1_310: -408933537
+      spr_tileset_sunnysideworld_16px 1_311: -667966491
+      spr_tileset_sunnysideworld_16px 1_312: 1046495833
+      spr_tileset_sunnysideworld_16px 1_313: -1816628101
+      spr_tileset_sunnysideworld_16px 1_314: 1590269700
+      spr_tileset_sunnysideworld_16px 1_315: -301939713
+      spr_tileset_sunnysideworld_16px 1_316: 925033236
+      spr_tileset_sunnysideworld_16px 1_317: -157455014
+      spr_tileset_sunnysideworld_16px 1_318: 280442361
+      spr_tileset_sunnysideworld_16px 1_319: -348172085
+      spr_tileset_sunnysideworld_16px 1_32: -1498124189
+      spr_tileset_sunnysideworld_16px 1_320: -304028959
+      spr_tileset_sunnysideworld_16px 1_321: -1057478761
+      spr_tileset_sunnysideworld_16px 1_322: -956041740
+      spr_tileset_sunnysideworld_16px 1_323: 960448726
+      spr_tileset_sunnysideworld_16px 1_324: -201847901
+      spr_tileset_sunnysideworld_16px 1_325: 295621372
+      spr_tileset_sunnysideworld_16px 1_326: -274185761
+      spr_tileset_sunnysideworld_16px 1_327: -92022180
+      spr_tileset_sunnysideworld_16px 1_328: -1747403467
+      spr_tileset_sunnysideworld_16px 1_329: -1147209096
+      spr_tileset_sunnysideworld_16px 1_33: 1907600412
+      spr_tileset_sunnysideworld_16px 1_330: 1625954079
+      spr_tileset_sunnysideworld_16px 1_331: 364973810
+      spr_tileset_sunnysideworld_16px 1_332: -1931339380
+      spr_tileset_sunnysideworld_16px 1_333: -486253540
+      spr_tileset_sunnysideworld_16px 1_334: -537154608
+      spr_tileset_sunnysideworld_16px 1_335: -368762207
+      spr_tileset_sunnysideworld_16px 1_336: -1621971408
+      spr_tileset_sunnysideworld_16px 1_337: 1197619180
+      spr_tileset_sunnysideworld_16px 1_338: -142810912
+      spr_tileset_sunnysideworld_16px 1_339: -480254839
+      spr_tileset_sunnysideworld_16px 1_34: 1756175005
+      spr_tileset_sunnysideworld_16px 1_340: -707749116
+      spr_tileset_sunnysideworld_16px 1_341: -1794239969
+      spr_tileset_sunnysideworld_16px 1_342: -1389860860
+      spr_tileset_sunnysideworld_16px 1_35: -7838430
+      spr_tileset_sunnysideworld_16px 1_36: -770673272
+      spr_tileset_sunnysideworld_16px 1_37: 905279714
+      spr_tileset_sunnysideworld_16px 1_38: -1723985804
+      spr_tileset_sunnysideworld_16px 1_39: -1854145883
+      spr_tileset_sunnysideworld_16px 1_4: 175002496
+      spr_tileset_sunnysideworld_16px 1_40: -1308187016
+      spr_tileset_sunnysideworld_16px 1_41: -988954579
+      spr_tileset_sunnysideworld_16px 1_42: -1599712141
+      spr_tileset_sunnysideworld_16px 1_43: -985996756
+      spr_tileset_sunnysideworld_16px 1_44: -1625184390
+      spr_tileset_sunnysideworld_16px 1_45: 104165613
+      spr_tileset_sunnysideworld_16px 1_46: 835606348
+      spr_tileset_sunnysideworld_16px 1_47: -1062873385
+      spr_tileset_sunnysideworld_16px 1_48: -1003675172
+      spr_tileset_sunnysideworld_16px 1_49: 1401987789
+      spr_tileset_sunnysideworld_16px 1_5: 638290089
+      spr_tileset_sunnysideworld_16px 1_50: -433813742
+      spr_tileset_sunnysideworld_16px 1_51: 131833090
+      spr_tileset_sunnysideworld_16px 1_52: 1288515415
+      spr_tileset_sunnysideworld_16px 1_53: -180628934
+      spr_tileset_sunnysideworld_16px 1_54: -518619627
+      spr_tileset_sunnysideworld_16px 1_55: 1665221160
+      spr_tileset_sunnysideworld_16px 1_56: 450876025
+      spr_tileset_sunnysideworld_16px 1_57: -1888949415
+      spr_tileset_sunnysideworld_16px 1_58: 1771319336
+      spr_tileset_sunnysideworld_16px 1_59: -559349219
+      spr_tileset_sunnysideworld_16px 1_6: -1285484405
+      spr_tileset_sunnysideworld_16px 1_60: 1671662603
+      spr_tileset_sunnysideworld_16px 1_61: 2123442287
+      spr_tileset_sunnysideworld_16px 1_62: 95701855
+      spr_tileset_sunnysideworld_16px 1_63: 1146924434
+      spr_tileset_sunnysideworld_16px 1_64: 88432854
+      spr_tileset_sunnysideworld_16px 1_65: 1073784530
+      spr_tileset_sunnysideworld_16px 1_66: -1845190693
+      spr_tileset_sunnysideworld_16px 1_67: 1789205724
+      spr_tileset_sunnysideworld_16px 1_68: -1070134626
+      spr_tileset_sunnysideworld_16px 1_69: -2038103500
+      spr_tileset_sunnysideworld_16px 1_7: 758528549
+      spr_tileset_sunnysideworld_16px 1_70: 915122204
+      spr_tileset_sunnysideworld_16px 1_71: 949471721
+      spr_tileset_sunnysideworld_16px 1_72: 1951025837
+      spr_tileset_sunnysideworld_16px 1_73: 476362700
+      spr_tileset_sunnysideworld_16px 1_74: -491709961
+      spr_tileset_sunnysideworld_16px 1_75: -177875791
+      spr_tileset_sunnysideworld_16px 1_76: -1333546080
+      spr_tileset_sunnysideworld_16px 1_77: 2043119470
+      spr_tileset_sunnysideworld_16px 1_78: -2135250595
+      spr_tileset_sunnysideworld_16px 1_79: -940486489
+      spr_tileset_sunnysideworld_16px 1_8: -999646584
+      spr_tileset_sunnysideworld_16px 1_80: -913591686
+      spr_tileset_sunnysideworld_16px 1_81: -1032678897
+      spr_tileset_sunnysideworld_16px 1_82: 3885842
+      spr_tileset_sunnysideworld_16px 1_83: -2040929487
+      spr_tileset_sunnysideworld_16px 1_84: 872858356
+      spr_tileset_sunnysideworld_16px 1_85: -733465572
+      spr_tileset_sunnysideworld_16px 1_86: -1727680604
+      spr_tileset_sunnysideworld_16px 1_87: -1623344576
+      spr_tileset_sunnysideworld_16px 1_88: 1613661024
+      spr_tileset_sunnysideworld_16px 1_89: 1238254531
+      spr_tileset_sunnysideworld_16px 1_9: -1272768383
+      spr_tileset_sunnysideworld_16px 1_90: -281288134
+      spr_tileset_sunnysideworld_16px 1_91: 394777271
+      spr_tileset_sunnysideworld_16px 1_92: -1467878605
+      spr_tileset_sunnysideworld_16px 1_93: 651329785
+      spr_tileset_sunnysideworld_16px 1_94: -1349864537
+      spr_tileset_sunnysideworld_16px 1_95: 1059588563
+      spr_tileset_sunnysideworld_16px 1_96: 451013546
+      spr_tileset_sunnysideworld_16px 1_97: 498342073
+      spr_tileset_sunnysideworld_16px 1_98: 973206999
+      spr_tileset_sunnysideworld_16px 1_99: -1070187765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
